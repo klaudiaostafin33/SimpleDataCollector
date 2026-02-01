@@ -15,7 +15,7 @@ Aplikacja wykorzystuje trzy różne źródła danych:
     - Dane w formacie JSON
     - Przykładowe posty tekstowe
 2. Pamięć urządzenia
-    - Zapis pobranych danych przy użyciu **DataStore Preferences**
+    - Zapis pobranych danych przy użyciu DataStore Preferences
     - Dane są dostępne po ponownym uruchomieniu aplikacji
 3. E-mail
     - Udostępnianie danych poprzez klienta pocztowego użytkownika
@@ -37,7 +37,7 @@ Aplikacja wykorzystuje trzy różne źródła danych:
 
 ## Wymagania techniczne
 - Android Studio
-- Minimalny SDK: zgodny z domyślną konfiguracją projektu
+- SDK: zgodny z domyślną konfiguracją projektu
 - Połączenie z Internetem (do pobierania danych z API)
 
 ## Instrukcja uruchomienia
